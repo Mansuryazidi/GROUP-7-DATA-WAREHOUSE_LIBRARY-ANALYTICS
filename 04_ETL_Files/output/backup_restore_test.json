@@ -1,0 +1,14 @@
+{
+  "backup_seconds": 0.017,
+  "restore_seconds": 0.001,
+  "tables_checked": 6,
+  "identical": true,
+  "counts": {
+    "fact_book_loan": 3399,
+    "fact_digital_download": 3591,
+    "fact_room_booking": 2902,
+    "dim_student": 311,
+    "dim_date": 1096,
+    "olap_cube_usage": 7563
+  }
+}

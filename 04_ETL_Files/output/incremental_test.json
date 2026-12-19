@@ -1,0 +1,28 @@
+{
+  "before": {
+    "fact_book_loan": 3399,
+    "fact_digital_download": 3591,
+    "fact_room_booking": 2902,
+    "open_loans": 580
+  },
+  "after_run_1": {
+    "fact_book_loan": 3424,
+    "fact_digital_download": 3601,
+    "fact_room_booking": 2917,
+    "open_loans": 595
+  },
+  "run_1_stdout_last": "[batch 2] SUCCESS in 0.6s -> {'fact_book_loan': 3424, 'fact_digital_download': 3601, 'fact_room_booking': 2917, 'dim_student': 311, 'olap_cube_usage': 7608}",
+  "after_run_2": {
+    "fact_book_loan": 3424,
+    "fact_digital_download": 3601,
+    "fact_room_booking": 2917,
+    "open_loans": 595
+  },
+  "run_2_stdout_last": "[batch 3] SUCCESS in 0.6s -> {'fact_book_loan': 3424, 'fact_digital_download': 3601, 'fact_room_booking': 2917, 'dim_student': 311, 'olap_cube_usage': 7608}",
+  "expected": {
+    "new_loans": 25,
+    "new_downloads": 10,
+    "new_bookings": 15,
+    "late_returns_applied": 10
+  }
+}

@@ -1,0 +1,67 @@
+ETL ERROR LOG  batch=1 mode=full run=2026-12-05 07:53:30
+Format: [SEVERITY] source | key | rule | message
+----------------------------------------------------------------------------------------------------
+
+### R-COUNT-OUTLIER  (4 entries in this batch; first 8 shown)
+[FLAG] digital_usage | 2025_H2:1115 | R-COUNT-OUTLIER | DownloadCount 1389 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[FLAG] digital_usage | 2025_H2:1116 | R-COUNT-OUTLIER | DownloadCount 1254 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[FLAG] digital_usage | 2025_H2:1117 | R-COUNT-OUTLIER | DownloadCount 1446 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[FLAG] digital_usage | 2025_H2:1118 | R-COUNT-OUTLIER | DownloadCount 1027 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+
+### R-DATE-ORDER  (8 entries in this batch; first 8 shown)
+[REJECT] book_transactions | 13466 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13467 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13468 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13469 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13470 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13471 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13472 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13473 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+
+### R-DEPT-IMPUTED  (99 entries in this batch; first 8 shown)
+[FLAG] book_transactions | 1012 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1024 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1100 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1184 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1230 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1254 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1278 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1312 | R-DEPT-IMPUTED | Department missing: looked up from student master
+
+### R-DEPT-UNKNOWN  (49 entries in this batch; first 8 shown)
+[FLAG] digital_usage | 2024:103 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:1031 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:1051 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:1269 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:176 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:220 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:282 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:304 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+
+### R-DUP-EXACT  (95 entries in this batch; first 8 shown)
+[FIX] book_transactions | 1299 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1306 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1370 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1377 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1396 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1483 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1566 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1593 | R-DUP-EXACT | Same TransactionID repeated - kept first
+
+### R-DUP-LOGICAL  (54 entries in this batch; first 8 shown)
+[FIX] book_transactions | 1219 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 1565 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 1667 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 1726 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2370 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2420 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2841 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2956 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+
+### R-HOURS-RANGE  (6 entries in this batch; first 8 shown)
+[REJECT] room_bookings | 15986 | R-HOURS-RANGE | DurationHours 0.0 outside (0,8]
+[REJECT] room_bookings | 15987 | R-HOURS-RANGE | DurationHours -1.0 outside (0,8]
+[REJECT] room_bookings | 15988 | R-HOURS-RANGE | DurationHours 24.0 outside (0,8]
+[REJECT] room_bookings | 15989 | R-HOURS-RANGE | DurationHours 24.0 outside (0,8]
+[REJECT] room_bookings | 15990 | R-HOURS-RANGE | DurationHours 0.0 outside (0,8]
+[REJECT] room_bookings | 15991 | R-HOURS-RANGE | DurationHours -1.0 outside (0,8]

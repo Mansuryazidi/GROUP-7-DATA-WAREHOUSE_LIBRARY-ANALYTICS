@@ -1,0 +1,223 @@
+
+==============================================================================
+STEP 1: Look at the MESSY raw data
+==============================================================================
+Say:  These are the 3 original files. See how the same thing is written in different ways.
+
+Book lending - department written many ways: ['AGR', 'Agri', 'Agriculture', 'BUS', 'Business', 'Business Admin', 'CS', 'Comp. Sci', 'CompSci', 'Computer Science'] ...
+Book lending - date styles: ['08-May-2024', '2024-05-10', '2024-11-11', '11-Jun-2025'] | returns missing: 592
+Room bookings - room written many ways: ['R-101', 'R-102', 'R-103', 'R-104', 'R-105', 'R-201', 'R-202', 'R-203'] ...
+Room bookings - time slot written many ways: ['10AM-12PM', '12PM-2PM', '2PM-4PM', '4PM-6PM', '6PM-8PM', '8AM-10AM', 'AM', 'Afternoon', 'Evening', 'Morning', 'PM']
+Digital downloads - date style per Excel sheet: {'2024': '06/17/2024', '2025_H1': '2025-30-01', '2025_H2': 'Oct 3, 2025'} 
+
+Raw rows: books=3,473  downloads=3,591  rooms=2,991
+
+==============================================================================
+STEP 2: Run the ETL: clean everything and load the warehouse
+==============================================================================
+Say:  One command collects, cleans, checks, removes duplicates and loads. Watch the time.
+
+[batch 1] transformed: books=3399 digital=3591 rooms=2902  errors logged=315
+[batch 1] SUCCESS in 0.7s -> {'fact_book_loan': 3399, 'fact_digital_download': 3591, 'fact_room_booking': 2902, 'dim_student': 311, 'olap_cube_usage': 7563}
+(took 1.0 seconds)
+
+Warehouse rows: {'fact_book_loan': 3399, 'fact_digital_download': 3591, 'fact_room_booking': 2902}
+
+==============================================================================
+STEP 3: Prove the data is clean (before vs after)
+==============================================================================
+Say:  19 department spellings became 6, and all dates are now one format.
+
+      clean_departments
+            Agriculture
+Business Administration
+       Computer Science
+              Education
+            Engineering
+        Health Sciences
+
+Sample clean dates in the date table: ['2024-01-15', '2025-03-01', '2025-12-31']
+
+Metrics recorded by the ETL:
+      source_name                          metric  value_before  value_after
+book_transactions   department_distinct_spellings            19            6
+book_transactions                exact_duplicates            35            0
+book_transactions              logical_duplicates            31            0
+    digital_usage     usertype_distinct_spellings             8            4
+    digital_usage resourcetype_distinct_spellings             9            3
+    digital_usage      faculty_distinct_spellings            18            6
+    digital_usage                exact_duplicates             0            0
+    room_bookings         room_distinct_spellings            36            9
+    room_bookings     timeslot_distinct_spellings            11            3
+    room_bookings                exact_duplicates            60            0
+    room_bookings              logical_duplicates            23            0
+
+
+==============================================================================
+STEP 4: Bad rows are NOT lost: they are logged with a reason
+==============================================================================
+Say:  Rows that cannot be trusted are set aside. Here are some examples.
+
+severity            source          rule                                                       message
+  REJECT book_transactions  R-DATE-ORDER          ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+     FIX book_transactions   R-DUP-EXACT                      Same TransactionID repeated - kept first
+     FIX book_transactions R-DUP-LOGICAL Same student+book+checkout date - dropped later TransactionID
+  REJECT     room_bookings R-HOURS-RANGE                              DurationHours -1.0 outside (0,8]
+
+        rule_id severity  rows
+R-COUNT-OUTLIER     FLAG     4
+   R-DATE-ORDER   REJECT     8
+ R-DEPT-IMPUTED     FLAG    99
+ R-DEPT-UNKNOWN     FLAG    49
+    R-DUP-EXACT      FIX    95
+  R-DUP-LOGICAL      FIX    54
+  R-HOURS-RANGE   REJECT     6
+
+==============================================================================
+STEP 5: Answer business questions with SQL
+==============================================================================
+Say:  Question: which departments use the library most?
+
+[Q02] LEVEL 1 | Department ranking by total library resource usage
+ usage_rank         department_name  book_loans  digital_downloads  room_bookings  total_usage  pct_of_total
+          1        Computer Science         919               4631            710         6260          24.0
+          2             Engineering         804               4388            625         5817          22.3
+          3 Business Administration         649               3757            488         4894          18.7
+          4               Education         318               2845            241         3404          13.0
+          5         Health Sciences         337               2626            325         3288          12.6
+          6             Agriculture         372               1779            301         2452           9.4
+
+Question: are digital resources replacing books? (digital share per quarter)
+[Q16] EXTRA | Are digital resources replacing physical books? Quarterly digital share of (loans + downloads)
+  yr qtr  loans  downloads  digital_share_pct  downloads_per_loan
+2024  Q1    534       1759               76.7                3.29
+2024  Q2    547       1998               78.5                3.65
+2024  Q3    294       1202               80.3                4.09
+2024  Q4    496       2915               85.5                5.88
+2025  Q1    434       2867               86.9                6.61
+2025  Q2    458       3414               88.2                7.45
+2025  Q3    251       2233               89.9                8.90
+2025  Q4    385       3941               91.1               10.24
+
+
+==============================================================================
+STEP 6: OLAP: drill-down, slice, dice, pivot
+==============================================================================
+Say:  Drill-down = zoom in from year to quarter to month. Slice, dice and pivot = different angles.
+
+[Q06a] LEVEL 2 DRILL-DOWN step 1 | Year
+ calendar_year  total_usage
+          2024        11086
+          2025        15544
+
+[Q06b] LEVEL 2 DRILL-DOWN step 2 | Quarter (within 2024)
+ calendar_year quarter_label  total_usage
+          2024            Q1         2604
+          2024            Q2         2909
+          2024            Q3         1724
+          2024            Q4         3849
+
+[Q06c] LEVEL 2 DRILL-DOWN step 3 | Month (within 2024 Q1)
+     ym month_name  total_usage
+2024-01    January          544
+2024-02   February          896
+2024-03      March         1164
+
+SLICE (only Q1 2024):
+[Q08] LEVEL 2 SLICE | Q1 2024 only (one value fixed on the Time dimension), by usage type and month
+     ym       usage_type  usage_units
+2024-01        Book Loan          132
+2024-01 Digital Download          345
+2024-01     Room Booking           67
+2024-02        Book Loan          195
+2024-02 Digital Download          598
+2024-02     Room Booking          103
+
+DICE (Engineering, March 2025):
+[Q09] LEVEL 2 DICE | Engineering digital downloads in March 2025 by user type and resource type
+    user_type resource_type  downloads  download_records  avg_minutes_where_known
+Undergraduate        E-book         66                12                     52.3
+      Faculty       Journal         29                 5                     26.0
+Undergraduate       Journal         27                 6                     31.4
+     Graduate        E-book         14                 4                     55.7
+Undergraduate       Article         13                 2                      6.0
+        Staff        E-book          8                 2                     47.0
+
+PIVOT (departments x resource types):
+[Q10] LEVEL 2 PIVOT | Resource types (columns) across departments (rows), downloads
+        department_name  e_books  journals  articles  total_downloads
+       Computer Science     2305      1360       966             4631
+            Engineering     1984      1518       886             4388
+Business Administration     1782      1063       912             3757
+              Education     1125      1108       612             2845
+        Health Sciences     1169       863       594             2626
+            Agriculture      794       596       389             1779
+
+
+==============================================================================
+STEP 7: Peak times: when are study rooms busiest?
+==============================================================================
+Say:  This helps the library plan staff and room opening hours.
+
+[Q03a] LEVEL 1 | Peak times: study-room bookings by weekday x time block (busiest first)
+ day_name slot_name  bookings  booked_hours
+  Tuesday Afternoon       255         513.0
+Wednesday Afternoon       249         514.0
+ Thursday Afternoon       239         487.5
+   Monday Afternoon       197         401.0
+  Tuesday   Morning       183         384.5
+
+[Q14] EXTRA | Which study rooms are most popular, and why? (capacity, session length, purpose mix)
+room_number  capacity  bookings  pct_of_bookings  avg_hours  pct_group_project  pct_walk_in
+       R101         4       468             16.1       2.07               40.2          7.7
+       R203         8       402             13.9       2.11               37.3          7.5
+       R201         4       390             13.4       2.07               41.0          6.9
+       R103         6       388             13.4       2.06               37.1          8.8
+       R202         6       354             12.2       2.04               36.7          9.6
+
+
+==============================================================================
+STEP 8: Add NEW data (incremental load)
+==============================================================================
+Say:  New loans and bookings arrive. We load only the new ones, and the second run adds nothing.
+
+Before: {'fact_book_loan': 3399, 'fact_digital_download': 3591, 'fact_room_booking': 2902}
+[batch 2] transformed: books=3409 digital=3591 rooms=2907  errors logged=315
+[batch 2] SUCCESS in 0.7s -> {'fact_book_loan': 3409, 'fact_digital_download': 3591, 'fact_room_booking': 2907, 'dim_student': 311, 'olap_cube_usage': 7578}
+(took 1.0 seconds)
+
+After 10 new loans + 5 new bookings: {'fact_book_loan': 3409, 'fact_digital_download': 3591, 'fact_room_booking': 2907}
+[batch 3] transformed: books=3409 digital=3591 rooms=2907  errors logged=315
+[batch 3] SUCCESS in 0.6s -> {'fact_book_loan': 3409, 'fact_digital_download': 3591, 'fact_room_booking': 2907, 'dim_student': 311, 'olap_cube_usage': 7578}
+(took 0.9 seconds)
+
+Run again, nothing new: {'fact_book_loan': 3409, 'fact_digital_download': 3591, 'fact_room_booking': 2907} <- no duplicates
+
+
+==============================================================================
+STEP 9: Student privacy
+==============================================================================
+Say:  Analysts never see real student IDs, only scrambled and masked ones.
+
+ student_key student_id_masked student_level        scrambled_id
+           0 Unknown (walk-in)       Unknown          UNKNOWN...
+           1      GRD-****-001      Graduate b8912817ac15fe6a...
+           2      GRD-****-002      Graduate 875be7371ac0a2c5...
+           3      GRD-****-003      Graduate 173c1980a93b2015...
+           4      GRD-****-004      Graduate ce6fe641097f6ecd...
+
+Real IDs exist only in the restricted vault table (admin/ETL only). Names, phones and grades are never stored.
+
+==============================================================================
+STEP 10: Backup and recovery test
+==============================================================================
+Say:  We back up the warehouse, destroy it, restore it, and prove nothing changed.
+
+Backup done in 0.01s
+!! Database deleted (simulated disaster) !! False
+Restored in 0.00s
+Before disaster: {'fact_book_loan': 3409, 'fact_digital_download': 3591, 'fact_room_booking': 2907, 'dim_student': 311}
+After restore:   {'fact_book_loan': 3409, 'fact_digital_download': 3591, 'fact_room_booking': 2907, 'dim_student': 311}
+IDENTICAL: True
+
+DEMO COMPLETE. Now show the 3 dashboards in ../06_Dashboards (JPG) and the Excel drop-down in department_dashboard.xlsx.

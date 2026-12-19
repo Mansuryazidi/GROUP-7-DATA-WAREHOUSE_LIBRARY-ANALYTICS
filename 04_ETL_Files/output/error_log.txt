@@ -1,0 +1,318 @@
+ETL ERROR LOG  batch=1 mode=full run=2026-12-05 07:53:30
+Format: [SEVERITY] source | key | rule | message
+----------------------------------------------------------------------------------------------------
+[FLAG] digital_usage | 2025_H2:1115 | R-COUNT-OUTLIER | DownloadCount 1389 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[FLAG] digital_usage | 2025_H2:1116 | R-COUNT-OUTLIER | DownloadCount 1254 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[FLAG] digital_usage | 2025_H2:1117 | R-COUNT-OUTLIER | DownloadCount 1446 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[FLAG] digital_usage | 2025_H2:1118 | R-COUNT-OUTLIER | DownloadCount 1027 > 500 - loaded with is_outlier=1 (excluded from analytics view/cube), flagged for review
+[REJECT] book_transactions | 13466 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13467 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13468 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13469 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13470 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13471 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13472 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[REJECT] book_transactions | 13473 | R-DATE-ORDER | ReturnDate 2025-03-02 before CheckoutDate 2025-03-20
+[FLAG] book_transactions | 1012 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1024 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1100 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1184 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1230 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1254 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1278 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1312 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1335 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1444 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1541 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1566 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1593 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1646 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1699 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1781 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1881 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1924 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1931 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1946 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1973 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1978 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 1989 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2024 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2026 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2059 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2121 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2152 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2173 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2220 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2280 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2289 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2293 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2308 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2323 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2406 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2433 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2437 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2467 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2503 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2532 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2543 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2654 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2657 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2682 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2714 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2729 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2787 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2823 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2857 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2913 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2953 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2973 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 2982 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3011 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3089 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3110 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3113 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3144 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3153 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3180 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3188 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3325 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3418 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3462 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3541 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3568 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3592 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3596 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3606 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3611 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3621 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3658 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3680 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3716 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3765 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3825 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3857 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3873 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3883 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3893 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3905 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3956 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 3963 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4008 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4021 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4031 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4064 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4118 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4142 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4145 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4192 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4209 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4219 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4326 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4372 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4374 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4382 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] book_transactions | 4396 | R-DEPT-IMPUTED | Department missing: looked up from student master
+[FLAG] digital_usage | 2024:103 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:1031 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:1051 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:1269 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:176 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:220 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:282 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:304 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:35 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:415 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:599 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:627 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:798 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:854 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:879 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:931 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:953 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:966 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2024:994 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:1041 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:122 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:155 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:157 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:298 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:320 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:42 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:495 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:580 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:597 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:711 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:783 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:922 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:949 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H1:989 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:10 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:1029 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:1115 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:173 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:193 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:201 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:209 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:297 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:318 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:319 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:530 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:789 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:816 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:875 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FLAG] digital_usage | 2025_H2:909 | R-DEPT-UNKNOWN | Faculty missing/unmapped -> Unknown
+[FIX] book_transactions | 1299 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1306 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1370 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1377 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1396 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1483 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1566 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1593 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 1758 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2149 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2192 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2216 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2288 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2375 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2480 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2578 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2578 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2872 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2887 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2889 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 2994 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3000 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3091 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3220 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3259 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3467 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3493 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3642 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3749 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3757 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 3893 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 4064 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 4212 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 4212 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] book_transactions | 4266 | R-DUP-EXACT | Same TransactionID repeated - kept first
+[FIX] room_bookings | 5075 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5095 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5101 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5185 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5350 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5370 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5412 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5431 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5446 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5469 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5491 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5502 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5531 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5572 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5648 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5710 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5765 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5800 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5812 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5870 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5893 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5923 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 5987 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6043 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6070 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6092 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6169 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6316 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6360 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6380 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6430 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6520 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6556 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6629 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6672 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6679 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6715 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6775 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6949 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 6997 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7073 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7082 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7168 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7211 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7216 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7287 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7288 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7317 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7370 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7401 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7411 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7432 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7517 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7555 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7616 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7711 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7723 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7748 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7821 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] room_bookings | 7862 | R-DUP-EXACT | Same BookingID repeated (system error) - kept first
+[FIX] book_transactions | 1219 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 1565 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 1667 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 1726 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2370 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2420 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2841 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 2956 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 3268 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 3793 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 3897 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 3954 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 4373 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9436 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9437 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9438 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9440 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9441 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9444 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9445 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9448 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9449 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9450 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9453 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9455 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9457 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9458 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9459 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9460 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9461 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] book_transactions | 9465 | R-DUP-LOGICAL | Same student+book+checkout date - dropped later TransactionID
+[FIX] room_bookings | 14961 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14967 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14968 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14969 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14970 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14971 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14975 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14976 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14978 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14979 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14982 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 14983 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 5114 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 5312 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 5330 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 5364 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 5528 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 5876 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 6058 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 6972 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 7195 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 7222 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[FIX] room_bookings | 7881 | R-DUP-LOGICAL | Same room/date/slot/student/duration/purpose - dropped later BookingID
+[REJECT] room_bookings | 15986 | R-HOURS-RANGE | DurationHours 0.0 outside (0,8]
+[REJECT] room_bookings | 15987 | R-HOURS-RANGE | DurationHours -1.0 outside (0,8]
+[REJECT] room_bookings | 15988 | R-HOURS-RANGE | DurationHours 24.0 outside (0,8]
+[REJECT] room_bookings | 15989 | R-HOURS-RANGE | DurationHours 24.0 outside (0,8]
+[REJECT] room_bookings | 15990 | R-HOURS-RANGE | DurationHours 0.0 outside (0,8]
+[REJECT] room_bookings | 15991 | R-HOURS-RANGE | DurationHours -1.0 outside (0,8]
